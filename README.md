@@ -1,3 +1,3 @@
 Layanan Antrean Kampus
 proyek TI3510
--Muhammad Syifa Rianto,240131182,SoraKyrion,ketua
+-Mareta,240131165,maretamaret02-png,anggota
