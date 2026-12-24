@@ -1,5 +1,6 @@
 Layanan Antrean Kampus
 Status: profil anggota lengkap, diperbarui mahasiswa3
+Status: profil anggota lengkap, diperbarui mahasiswa2
 Status: profil anggota lengkap, diperbarui mahasiswa1
 proyek TI3510
 -Muhammad Syifa Rianto,240131182,SoraKyrion,ketua
