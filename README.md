@@ -1,5 +1,5 @@
 Layanan Antrean Kampus
-Status: kerangka awal
+Status: profil anggota lengkap, diperbarui mahasiswa2
 proyek TI3510
 -Muhammad Syifa Rianto,240131182,SoraKyrion,ketua
 -Muhammad kasyful Anwar,240131069,muhammadkasyfulanwar757-cpu,anggota
